@@ -1,3 +1,11 @@
+# Installation
+<details>
+<summary>error: externally-managed-environment</summary>
+`sudo apt install pipx`<br>
+`pipx install prefect`<br>
+`prefect version`<br>
+</details>
+
 # Starting
 <details>
 <summary>Errors in console after successfully running a script</summary>
@@ -11,3 +19,7 @@ Switch to Postgres instead of SQLite if you need persistent / production setup.<
 Use engine.dispose() or explicit session cleanup before shutdown.<br>
 </details>
 
+<details>
+<summary>Starting</summary>
+pipx run prefect python gs.py
+</details>
