@@ -11,4 +11,3 @@ Switch to Postgres instead of SQLite if you need persistent / production setup.<
 Use engine.dispose() or explicit session cleanup before shutdown.<br>
 </details>
 
-NEST
